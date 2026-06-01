@@ -101,7 +101,7 @@ header{
     background:
     linear-gradient(
         rgba(8,27,41,0.75),
-        rgba(8,27,41,0.92)
+        rgba(39, 73, 97, 0.92)
     ),
 
     url(./image/Background2.jpg);
@@ -566,9 +566,16 @@ RIGHT CONTENT
 
 .about-right-col{
 
-    position:relative;
+    position: relative;
 
-    overflow:visible;
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    gap: 25px;
+
     z-index: 1;
 }
 
@@ -576,105 +583,212 @@ RIGHT CONTENT
 
 #para{
 
-    font-size:24px;
+    font-size: 26px;
 
-    line-height:42px;
-    margin-bottom:35px;
+    line-height: 42px;
+
+    font-weight: 600;
+
+    color: #fff;
+
+    margin-bottom: 10px;
+}
+
+#para span{
+
+    color: #e74c3c;
+
+    font-weight: 700;
 }
 
 /* =========================================
-WORK EXPERIENCE GRID
+WORK EXPERIENCE SECTION
 ========================================= */
 
 #workexp{
 
-    display:grid;
+    display: grid;
 
-    grid-template-columns:1fr 1fr;
+    grid-template-columns: 1fr 1fr;
 
-    gap:25px;
+    gap: 22px;
 
-    margin-top:25px;
-    z-index: 1;
+    width: 100%;
 }
 
 /* =========================================
-CARD
+CARD DESIGN
 ========================================= */
 
 #workexp span{
 
-    display:block;
+    position: relative;
 
-    background:
-    rgba(255,255,255,0.05);
+    display: block;
 
-    border:
-    1px solid rgba(255,255,255,0.08);
+    background: rgba(255,255,255,0.05);
 
-    border-radius:22px;
+    backdrop-filter: blur(14px);
 
-    padding:28px;
+    border: 1px solid rgba(255,255,255,0.08);
 
-    line-height:34px;
+    border-radius: 24px;
 
-    font-size:17px;
+    padding: 28px;
 
-    text-align:left;
+    line-height: 30px;
 
-    transition:0.4s ease;
+    font-size: 15.8px;
+
+    color: black;
+
+    overflow: hidden;
+
+    transition: all 0.4s ease;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.18);
     z-index: 1;
 }
 
-/* =========================================
-HOVER EFFECT
-========================================= */
+/* TOP GLOW LINE */
+
+#workexp span::before{
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    height: 4px;
+
+    background: linear-gradient(
+    90deg,
+    #e74c3c,
+    #ff7675,
+    #fdcb6e);
+
+    opacity: 0.9;
+}
+
+/* HOVER */
 
 #workexp span:hover{
 
-    transform:translateY(-8px);
+    transform: translateY(-10px);
 
-    border-color:#e74c3c;
+    border-color: rgba(231,76,60,0.5);
 
-    background:
-    rgba(255,255,255,0.08);
+    background: rgba(255,255,255,0.08);
 
     box-shadow:
-    0 15px 35px rgba(231,76,60,0.18);
-
-    cursor:pointer;
+    0 20px 40px rgba(231,76,60,0.18);
 }
 
 /* =========================================
-STRONG
+TEXT STYLING
 ========================================= */
 
 #workexp strong{
 
-    font-weight:700;
+    color: black;
+
+    font-weight: 700;
+}
+
+/* LIST STYLE LOOK */
+
+#workexp br{
+
+    display: block;
+
+    content: "";
+
+    margin-top: 10px;
+}
+
+/* =========================================
+BUTTON
+========================================= */
+
+.c-btn{
+
+    margin-top: 10px;
+
+    padding: 14px 32px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    background: linear-gradient(
+    135deg,
+    #e74c3c,
+    #ff6b6b);
+
+    color: black;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.4s ease;
+
+    box-shadow:
+    0 10px 25px rgba(231,76,60,0.3);
+}
+
+.c-btn:hover{
+
+    transform: translateY(-5px);
+
+    box-shadow:
+    0 18px 35px rgba(231,76,60,0.4);
 }
 
 /* =========================================
 RESPONSIVE
 ========================================= */
 
+@media(max-width:1200px){
+
+    #workexp{
+
+        grid-template-columns: 1fr;
+    }
+
+}
+
 @media(max-width:992px){
 
     .about-row{
 
-        grid-template-columns:1fr;
+        grid-template-columns: 1fr;
 
-        gap:50px;
-    }
-
-    #workexp{
-
-        grid-template-columns:1fr;
+        gap: 50px;
     }
 
     .about-left-col{
 
-        order:-1;
+        order: -1;
+
+        position: relative;
+
+        top: 0;
+
+        text-align: center;
+    }
+
+    .about-left-col img{
+
+        max-width: 420px;
     }
 
 }
@@ -683,26 +797,33 @@ RESPONSIVE
 
     #about{
 
-        padding:90px 6%;
+        padding: 90px 6%;
     }
 
     #para{
 
-        font-size:20px;
+        font-size: 21px;
 
-        line-height:34px;
+        line-height: 34px;
     }
 
     #workexp span{
 
-        padding:22px;
+        padding: 22px;
 
-        font-size:16px;
+        font-size: 15px;
 
-        line-height:30px;
+        line-height: 28px;
+    }
+
+    .c-btn{
+
+        width: 100%;
     }
 
 }
+
+
 /* =========================================
 SKILLS SECTION
 ========================================= */
@@ -763,7 +884,7 @@ SKILLS SECTION
 
 .skill-description{
 
-    color:#d1d5db;
+    color:black;
 
     line-height:32px;
 
@@ -853,7 +974,7 @@ SKILLS SECTION
 
     font-weight:600;
 
-    color:white;
+    color:black;
 }
 
 /* BAR */
@@ -1248,6 +1369,43 @@ SERVICES
         transform:translateX(-50%);
     }
 
+}
+/* =========================================
+SKILL CONTENT TOGGLE
+========================================= */
+
+.full-content{
+
+    max-height: 0;
+
+    overflow: hidden;
+
+    opacity: 0;
+
+    transition:
+    max-height 0.6s ease,
+    opacity 0.5s ease,
+    margin-top 0.5s ease;
+
+    margin-top: 0;
+}
+
+/* ACTIVE STATE */
+
+.full-content.active{
+
+    max-height: 2500px;
+
+    opacity: 1;
+
+    margin-top: 20px;
+}
+
+/* BUTTON */
+
+.read-more-btn{
+
+    margin-top: 25px;
 }
 
 /* =========================================

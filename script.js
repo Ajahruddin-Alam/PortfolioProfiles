@@ -220,31 +220,29 @@ window.addEventListener(
 
 revealOnScroll();
 
-/* =========================================
-EXPLORE MORE
-========================================= */
 
-function toggleSkills(){
+function toggleSkills() {
 
     const fullContent =
-        document.getElementById("fullContent");
+    document.getElementById("fullContent");
 
     const button =
-        document.getElementById("readMoreBtn");
+    document.getElementById("readMoreBtn");
 
-    fullContent.classList.toggle("show-content");
+    fullContent.classList.toggle("active");
 
-    if(fullContent.classList.contains("show-content")){
+    if(fullContent.classList.contains("active")){
 
-        button.innerHTML = "Show Less";
+        button.innerText = "Show Less";
 
-    }else{
+    } else {
 
-        button.innerHTML = "Explore More";
+        button.innerText = "Explore More";
 
     }
 
 }
+
 
 /* =========================================
 HIRE BUTTON
