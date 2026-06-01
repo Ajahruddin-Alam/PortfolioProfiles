@@ -11,6 +11,7 @@ html{
 
 body{
     overflow-x:hidden;
+    position: relative;
     width:100%;
     font-family:'Poppins',sans-serif;
     background:#081b29;
@@ -113,6 +114,7 @@ header{
     position:relative;
 
     overflow:hidden;
+    z-index: 1;
 }
 
 /* =========================================
@@ -136,8 +138,8 @@ nav{
     top:0;
     left:0;
 
-    z-index:999;
-
+     z-index:999999;
+  isolation:isolate;
     background:
     rgba(8,27,41,0.75);
 
@@ -231,14 +233,17 @@ HERO SECTION
 
     align-items:center;
 
-    min-height:100vh;
+    min-height:calc(100vh - 90px);
 
     gap:30px;
+    position:relative;
+
+    z-index:1;
 }
 
 .text{
 
-    padding-top:120px;
+    padding-top:40px;
 
     padding-left:80px;
 }
@@ -297,7 +302,7 @@ HERO SECTION
 
     align-items:center;
 
-    padding-top:100px;
+    padding-top:20px;
 }
 
 .hero-image img{
@@ -489,11 +494,11 @@ ABOUT SECTION
 
     position:relative;
 
-    z-index:9999;
+    z-index:1;
 
     padding:120px 8%;
 
-    overflow:hidden;
+    overflow:visible;
 
 }
 
@@ -509,28 +514,20 @@ ABOUT ROW
 
     gap:50px;
 
-    align-items:center;
-    overflow: hidden;
-    z-index: 1;
-}
+    align-items:start;
 
+    overflow:visible;
+}
 /* =========================================
 LEFT IMAGE
 ========================================= */
 .about-left-col{
 
-    position:sticky;
-
-    top:120px;
+    position:relative;
 
     height:fit-content;
 
     display:block;
-
-    justify-content:center;
-
-    align-items:start;
-    z-index: 1;
 }
 
 /* IMAGE */
@@ -589,7 +586,7 @@ RIGHT CONTENT
 
     font-weight: 600;
 
-    color: #fff;
+    color: black;
 
     margin-bottom: 10px;
 }
@@ -648,7 +645,6 @@ CARD DESIGN
 
     box-shadow:
     0 10px 30px rgba(0,0,0,0.18);
-    z-index: 1;
 }
 
 /* TOP GLOW LINE */
@@ -840,8 +836,9 @@ SKILLS SECTION
     transition:0.4s ease;
     align-items:flex-start;
 }
-
-/* LEFT */
+/* =========================================
+LEFT CARD
+========================================= */
 
 .skill-content-card{
 
@@ -849,8 +846,7 @@ SKILLS SECTION
 
     z-index:1;
 
-    background:
-    rgba(255,255,255,0.05);
+    background:#112240;
 
     border:
     1px solid rgba(255,255,255,0.08);
@@ -860,10 +856,14 @@ SKILLS SECTION
     border-radius:24px;
 
     overflow:hidden;
- backdrop-filter:blur(10px);
 
     transition:0.4s ease;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.25);
 }
+
+/* HOVER */
 
 .skill-content-card:hover{
 
@@ -875,42 +875,130 @@ SKILLS SECTION
     0 15px 35px rgba(231,76,60,0.18);
 }
 
+/* TITLE */
+
 .skill-content-card h2{
 
     margin-bottom:20px;
 
     color:#f39c12;
+
+    font-size:30px;
 }
+
+/* DESCRIPTION */
 
 .skill-description{
 
-    color:black;
+    color:#d1d5db;
 
     line-height:32px;
 
     margin-bottom:25px;
+
+    font-size:16px;
 }
 
-/* EXPLORE MORE */
+/* =========================================
+CATEGORY
+========================================= */
 
-.hidden-content{
+.skill-category{
+
+    margin-bottom:22px;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    background:
+    rgba(255,255,255,0.03);
+
+    border:
+    1px solid rgba(255,255,255,0.05);
+
+    transition:0.4s ease;
+}
+
+/* HOVER */
+
+.skill-category:hover{
+
+    transform:translateY(-4px);
+
+    border-color:#e74c3c;
+
+    background:
+    rgba(255,255,255,0.05);
+}
+
+/* TITLE */
+
+.skill-category h3{
+
+    color:#f39c12;
+
+    margin-bottom:10px;
+
+    font-size:20px;
+}
+
+/* TEXT */
+
+.skill-category p{
+
+    color:#d1d5db;
+
+    line-height:30px;
+
+    font-size:15px;
+}
+
+/* =========================================
+EXPLORE MORE
+========================================= */
+
+.full-content{
 
     max-height:0;
 
     overflow:hidden;
 
-    transition:0.5s ease;
-     backdrop-filter:blur(10px);
+    opacity:0;
 
+    transition:
+    max-height 0.7s ease,
+    opacity 0.5s ease,
+    margin-top 0.5s ease;
 
+    margin-top:0;
 }
 
-.show-content{
+/* ACTIVE */
 
-    max-height:1000px;
+.full-content.active{
+
+    max-height:3000px;
+
+    opacity:1;
+
+    margin-top:20px;
 }
 
-/* RIGHT */
+/* =========================================
+BUTTON
+========================================= */
+
+.read-more-btn{
+
+    margin-top:25px;
+
+    width:100%;
+}
+
+/* =========================================
+RIGHT SIDE
+========================================= */
 
 .progress-div{
 
@@ -921,7 +1009,9 @@ SKILLS SECTION
     gap:22px;
 }
 
-/* SKILL CARD */
+/* =========================================
+SKILL CARD
+========================================= */
 
 .skill-card{
 
@@ -929,8 +1019,7 @@ SKILLS SECTION
 
     z-index:1;
 
-    background:
-    rgba(255,255,255,0.05);
+    background:#112240;
 
     border:
     1px solid rgba(255,255,255,0.08);
@@ -942,6 +1031,9 @@ SKILLS SECTION
     overflow:hidden;
 
     transition:0.4s ease;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.20);
 }
 
 /* HOVER */
@@ -954,15 +1046,13 @@ SKILLS SECTION
 
     border-color:#e74c3c;
 
-    background:
-    rgba(255,255,255,0.08);
-
     box-shadow:
-    0 15px 35px rgba(231,76,60,0.18),
-    0 0 20px rgba(243,156,18,0.10);
+    0 15px 35px rgba(231,76,60,0.18);
 }
 
-/* INFO */
+/* =========================================
+INFO
+========================================= */
 
 .skill-info{
 
@@ -974,10 +1064,12 @@ SKILLS SECTION
 
     font-weight:600;
 
-    color:black;
+    color:#fff;
 }
 
-/* BAR */
+/* =========================================
+BAR
+========================================= */
 
 .skill-bar{
 
@@ -994,7 +1086,9 @@ SKILLS SECTION
     position:relative;
 }
 
-/* PROGRESS */
+/* =========================================
+PROGRESS
+========================================= */
 
 .skill-progress{
 
@@ -1017,7 +1111,7 @@ SKILLS SECTION
     position:relative;
 }
 
-/* GLOW EFFECT */
+/* GLOW */
 
 .skill-progress::after{
 
@@ -1036,12 +1130,11 @@ SKILLS SECTION
     rgba(255,255,255,0.7);
 
     filter:blur(8px);
-     backdrop-filter:blur(10px);
-
-    transition:0.4s ease;
 }
 
-/* RESPONSIVE */
+/* =========================================
+RESPONSIVE
+========================================= */
 
 @media(max-width:992px){
 
@@ -1049,7 +1142,6 @@ SKILLS SECTION
 
         grid-template-columns:1fr;
     }
-
 }
 
 @media(max-width:768px){
@@ -1064,6 +1156,10 @@ SKILLS SECTION
         padding:25px;
     }
 
+    .skill-content-card h2{
+
+        font-size:26px;
+    }
 }
 
 /* =========================
@@ -1369,43 +1465,6 @@ SERVICES
         transform:translateX(-50%);
     }
 
-}
-/* =========================================
-SKILL CONTENT TOGGLE
-========================================= */
-
-.full-content{
-
-    max-height: 0;
-
-    overflow: hidden;
-
-    opacity: 0;
-
-    transition:
-    max-height 0.6s ease,
-    opacity 0.5s ease,
-    margin-top 0.5s ease;
-
-    margin-top: 0;
-}
-
-/* ACTIVE STATE */
-
-.full-content.active{
-
-    max-height: 2500px;
-
-    opacity: 1;
-
-    margin-top: 20px;
-}
-
-/* BUTTON */
-
-.read-more-btn{
-
-    margin-top: 25px;
 }
 
 /* =========================================
