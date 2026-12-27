@@ -26,6 +26,7 @@ img{
 section{
     padding:100px 70px;
     overflow:hidden;
+    scroll-margin-top:90px;
 }
 nav{
 
@@ -114,7 +115,6 @@ header{
     position:relative;
 
     overflow:hidden;
-    z-index: 1;
 }
 
 /* =========================================
@@ -493,8 +493,6 @@ ABOUT SECTION
 #about{
 
     position:relative;
-
-    z-index:1;
 
     padding:120px 8%;
 
