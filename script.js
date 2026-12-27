@@ -37,20 +37,20 @@ function typeLoop(element, phrases) {
     let deleting = false;
 
     function update() {
-        const phrase = phrases[phraseIndex];
         characterCount += deleting ? -1 : 1;
-        element.textContent = phrase.slice(0, characterCount);
 
         let delay = deleting ? 45 : 85;
-        if (!deleting && characterCount === phrase.length) {
+        if (!deleting && characterCount === phrases[phraseIndex].length) {
             deleting = true;
             delay = 1100;
         } else if (deleting && characterCount === 0) {
             deleting = false;
             phraseIndex = (phraseIndex + 1) % phrases.length;
-            delay = 250;
+            characterCount = 1;
+            delay = 85;
         }
 
+        element.textContent = phrases[phraseIndex].slice(0, characterCount);
         window.setTimeout(update, delay);
     }
 
