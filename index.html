@@ -8,6 +8,10 @@
     <meta name="viewport"
         content="width=device-width, initial-scale=1.0">
 
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src https://*.tawk.to; form-action 'self' https://formspree.io; img-src 'self' data: https://*.tawk.to; script-src 'self' https://*.tawk.to; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com https://*.tawk.to; font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net https://*.tawk.to; connect-src 'self' https://*.tawk.to wss://*.tawk.to; upgrade-insecure-requests">
+
     <title>Ajaharuddin Portfolio</title>
 
     <!-- CSS -->
@@ -38,10 +42,15 @@
         rel="stylesheet">
 
 </head>
-<!-- ========================================= WHATSAPP FLOATING CHAT ========================================= --> <a href="https://wa.me/7355346438?text=Hello%20Ajaharuddin%20Sir" class="whatsapp-float" target="_blank"> <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp"> </a>
-
 
 <body>
+
+    <a href="https://wa.me/7355346438?text=Hello%20Ajaharuddin%20Sir"
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer">
+        <img src="./WhatsApp.svg.webp" alt="WhatsApp">
+    </a>
 
     <!-- =========================
 LOADER
@@ -92,7 +101,8 @@ HEADER
                 <a href="#contact">Contact</a>
 
                 <a href="./Ajaharuddin_Alam_Resume_Full_Stack_Developer_Gulf_Asia.pdf"
-                    target="_blank">
+                    target="_blank"
+                    rel="noopener noreferrer">
 
                     Resume
 
@@ -145,7 +155,7 @@ HEADER
 
                 <div class="hero-buttons">
 
-                    <button onclick="openModal()"
+                    <button id="hireButton"
                         class="c-btn">
 
                         Hire Me
@@ -153,7 +163,8 @@ HEADER
                     </button>
 
                     <a href="./Ajaharuddin_Alam_Resume_Full_Stack_Developer_Gulf_Asia.pdf"
-                        target="_blank">
+                        target="_blank"
+                        rel="noopener noreferrer">
 
                         <button class="outline-btn">
 
@@ -282,7 +293,8 @@ IT Infrastructure, Firewall Monitoring, Database Management, Cloud Services, Tec
                 </div>
 <br>
                 <a href="./Ajaharuddin_Alam_Resume_Full_Stack_Developer_Gulf_Asia.pdf"
-                    target="_blank">
+                    target="_blank"
+                    rel="noopener noreferrer">
                     <button class="c-btn">
 
                         Download CV
@@ -444,7 +456,7 @@ SKILLS
     <!-- BUTTON -->
 
     <button class="c-btn read-more-btn"
-      onclick="toggleSkills()"
+      type="button"
       id="readMoreBtn">
 
       Explore More
@@ -600,7 +612,8 @@ PROJECTS
         </p>
 
         <a href="https://ajahruddin-alam.github.io/Pathsala/"
-          target="_blank">
+          target="_blank"
+          rel="noopener noreferrer">
 
           Visit Project
 
@@ -624,7 +637,8 @@ PROJECTS
         </p>
 
         <a href="https://ajahruddin-alam.github.io/Go-Trip/"
-          target="_blank">
+          target="_blank"
+          rel="noopener noreferrer">
 
           Visit Project
 
@@ -648,7 +662,8 @@ PROJECTS
         </p>
 
         <a href="https://ajahruddin-alam.github.io/CoffeeBaroint/"
-          target="_blank">
+          target="_blank"
+          rel="noopener noreferrer">
 
           Visit Project
 
@@ -672,7 +687,8 @@ PROJECTS
         </p>
 
         <a href="https://ajahruddin-alam.github.io/PortfolioProfiles/"
-          target="_blank">
+          target="_blank"
+          rel="noopener noreferrer">
 
           Visit Project
 
@@ -696,7 +712,8 @@ PROJECTS
         </p>
 
         <a href="https://naazai.netlify.app/"
-          target="_blank">
+          target="_blank"
+          rel="noopener noreferrer">
 
           Visit Project
 
@@ -720,7 +737,8 @@ PROJECTS
         </p>
 
         <a href="https://livecrickets.netlify.app/"
-          target="_blank">
+          target="_blank"
+          rel="noopener noreferrer">
 
           Visit Project
 
@@ -744,7 +762,8 @@ PROJECTS
         </p>
 
         <a href="https://dinosaurgames.netlify.app/"
-          target="_blank">
+          target="_blank"
+          rel="noopener noreferrer">
 
           Visit Project
 
@@ -768,7 +787,8 @@ PROJECTS
         </p>
 
         <a href="https://crazyquizapp.netlify.app/"
-          target="_blank">
+          target="_blank"
+          rel="noopener noreferrer">
 
           Visit Project
 
@@ -792,7 +812,8 @@ PROJECTS
         </p>
 
         <a href="https://accountcalculate.netlify.app/"
-          target="_blank">
+          target="_blank"
+          rel="noopener noreferrer">
 
           Visit Project
 
@@ -816,7 +837,8 @@ PROJECTS
         </p>
 
         <a href="https://jaljeevikanotetaker.netlify.app/"
-          target="_blank">
+          target="_blank"
+          rel="noopener noreferrer">
 
           Visit Project
 
@@ -1078,21 +1100,24 @@ FOOTER
             </a>
 
             <a href="https://www.facebook.com/sonu.alam.18294053/"
-                target="_blank">
+                target="_blank"
+                rel="noopener noreferrer">
 
                 <i class="bi bi-facebook"></i>
 
             </a>
 
             <a href="https://www.instagram.com/ajahruddin_alam/?hl=en"
-                target="_blank">
+                target="_blank"
+                rel="noopener noreferrer">
 
                 <i class="bi bi-instagram"></i>
 
             </a>
 
             <a href="https://www.linkedin.com/in/ajaharuddin-alam-a96b13231/"
-                target="_blank">
+                target="_blank"
+                rel="noopener noreferrer">
 
                 <i class="bi bi-linkedin"></i>
 
@@ -1111,33 +1136,6 @@ AND PASTE ONLY THIS
 <!-- MAIN SCRIPT -->
 
 <script src="./script.js"></script>
-
-<!-- TAWK TO CHATBOT -->
-
-<script type="text/javascript">
-
-var Tawk_API = Tawk_API || {},
-    Tawk_LoadStart = new Date();
-
-(function () {
-
-    var s1 = document.createElement("script"),
-        s0 = document.getElementsByTagName("script")[0];
-
-    s1.async = true;
-
-    s1.src =
-    'https://embed.tawk.to/66fa45d74cbc4814f7e0d04f/1i90q1l4h';
-
-    s1.charset = 'UTF-8';
-
-    s1.setAttribute('crossorigin', '*');
-
-    s0.parentNode.insertBefore(s1, s0);
-
-})();
-
-</script>
 
 </body>
 

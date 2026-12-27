@@ -145,3 +145,22 @@ function toggleSkills() {
 function openModal() {
     window.alert("Thank you for your interest! Please contact me through WhatsApp or Contact Form.");
 }
+
+const hireButton = document.getElementById("hireButton");
+if (hireButton) {
+    hireButton.addEventListener("click", openModal);
+}
+
+const readMoreButton = document.getElementById("readMoreBtn");
+if (readMoreButton) {
+    readMoreButton.addEventListener("click", toggleSkills);
+}
+
+window.Tawk_API = window.Tawk_API || {};
+window.Tawk_LoadStart = new Date();
+const tawkScript = document.createElement("script");
+tawkScript.async = true;
+tawkScript.src = "https://embed.tawk.to/66fa45d74cbc4814f7e0d04f/1i90q1l4h";
+tawkScript.charset = "UTF-8";
+tawkScript.crossOrigin = "anonymous";
+document.head.appendChild(tawkScript);
