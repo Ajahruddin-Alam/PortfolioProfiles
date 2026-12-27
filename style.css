@@ -471,10 +471,9 @@ SECTION INFO
     margin-bottom:60px;
 }
 
-.section-info h1{
-
+.section-info h2{
     font-size:52px;
-
+    color:#d1d5db;
     margin-bottom:12px;
 }
 
