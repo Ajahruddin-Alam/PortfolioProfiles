@@ -60,12 +60,15 @@ function typeLoop(element, phrases) {
 typeLoop(document.querySelector(".auto"), [
     "Full Stack Developer",
     "Automation Engineer",
+    "Game Developer",
     "Dashboard Developer",
     "System Administrator"
 ]);
 typeLoop(document.querySelector(".auto1"), [
     "Full Stack Developer",
     "Automation Engineer",
+    "Game Developer",
+    "Dashboard Developer",
     "System Administrator"
 ]);
 
